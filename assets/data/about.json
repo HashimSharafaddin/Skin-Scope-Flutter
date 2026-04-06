@@ -1,0 +1,46 @@
+{
+  "en": [
+    {
+      "title": "What Skin Scope is for",
+      "description": "Skin Scope helps you capture photos of your skin and review AI-assisted insights in a clear, readable format. The app is designed for general awareness and self-monitoring between professional visits.",
+      "items": []
+    },
+    {
+      "title": "Important limitation",
+      "description": "",
+      "items": [
+        {
+          "sub_title": null,
+          "description": "It does not replace an examination by a qualified healthcare professional. If you notice a changing lesion, pain, infection, or any urgent symptom, seek medical advice promptly."
+        }
+      ]
+    },
+    {
+      "title": "Using the app responsibly",
+      "description": "Features and analysis may evolve over time. Use the app responsibly and always follow your clinician’s guidance.",
+      "items": []
+    }
+  ],
+  "ar": [
+    {
+      "title": "الغرض من التطبيق",
+      "description": "يساعدك Skin Scope على التقاط صور للبشرة ومراجعة معلومات بمساعدة الذكاء الاصطناعي بصيغة واضحة ومقروءة. التطبيق مخصص للتوعية والمتابعة الذاتية بين زيارات المختص.",
+      "items": []
+    },
+    {
+      "title": "حد مهم",
+      "description": "",
+      "items": [
+        {
+          "sub_title": null,
+          "description": "ولا يغني عن الفحص لدى مختص رعاية صحية مؤهل. إذا لاحظت تغيرًا في وحمة، أو ألمًا، أو التهابًا، أو أي أعراض عاجلة، فاطلب المشورة الطبية دون تأخير."
+        }
+      ]
+    },
+    {
+      "title": "استخدام مسؤول",
+      "description": "قد تتطور الميزات والتحليلات مع الوقت. استخدم التطبيق بمسؤولية واتبع دائمًا توجيهات طبيبك.",
+      "items": []
+    }
+  ]
+}

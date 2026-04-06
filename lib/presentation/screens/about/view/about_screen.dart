@@ -1,0 +1,63 @@
+import 'package:auto_route/auto_route.dart';
+import 'package:easy_localization/easy_localization.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+
+import '../../../../../config/colors.dart';
+import '../../../../../config/strings.dart';
+import '../../../../../utils/common_themes.dart';
+import '../../../sharedWidgets/legal_document_content.dart';
+
+@RoutePage()
+class AboutScreen extends StatefulWidget {
+  const AboutScreen({super.key});
+
+  @override
+  State<AboutScreen> createState() => _AboutScreenState();
+}
+
+class _AboutScreenState extends State<AboutScreen> {
+  List<LegalSection>? _sections;
+  String? _error;
+
+  @override
+  void initState() {
+    super.initState();
+    _load();
+  }
+
+  Future<void> _load() async {
+    try {
+      final raw = await rootBundle.loadString('assets/data/about.json');
+      final lang = context.locale.languageCode;
+      final sections = parseLegalSections(raw, languageCode: lang);
+      if (mounted) setState(() => _sections = sections);
+    } catch (e) {
+      if (mounted) setState(() => _error = e.toString());
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: statusBarColor,
+      appBar: AppBar(
+        backgroundColor: statusBarColor,
+        surfaceTintColor: Colors.transparent,
+        title: Text(Strings.aboutApp.tr()),
+      ),
+      body: Container(
+        width: double.infinity,
+        height: double.infinity,
+        decoration: BoxDecoration(gradient: getScreenGradient()),
+        child: SafeArea(
+          child: _error != null ?
+          Center(child: Padding(padding: const EdgeInsets.all(24), child: Text(_error!))) :
+          _sections == null ?
+          const Center(child: CircularProgressIndicator()) :
+          LegalDocumentScrollView(sections: _sections!),
+        ),
+      ),
+    );
+  }
+}

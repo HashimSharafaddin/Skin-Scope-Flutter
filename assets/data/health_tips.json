@@ -1,0 +1,1431 @@
+{
+  "tips": [
+    {
+      "id": "sunscreen_spf",
+      "en": {
+        "title": "Use sunscreen every day",
+        "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Why it matters",
+            "description": "Ultraviolet (UV) exposure contributes to photoaging, uneven tone, and long-term skin damage. Daily sunscreen is one of the most effective habits you can keep for healthy-looking skin over time."
+          },
+          {
+            "sub_title": "What to choose",
+            "description": "Pick a broad-spectrum product labeled SPF 30 or higher. Match texture to your skin type—fluid or gel for oil-prone skin, cream for dry skin."
+          },
+          {
+            "sub_title": "How to apply",
+            "description": "Use enough product to cover all exposed areas, including ears, neck, and hands. Reapply every two hours when outdoors, and after swimming, sweating, or towel-drying."
+          },
+          {
+            "sub_title": null,
+            "description": "On cloudy days UV still reaches your skin—keep the habit year-round."
+          }
+        ]
+      },
+      "ar": {
+        "title": "استخدم واقي الشمس يوميًا",
+        "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "لماذا يهم الأمر",
+            "description": "تعرض البشرة للأشعة فوق البنفسجية يساهم في الشيخوخة المبكرة وعدم توحد اللون مع الوقت. واقي الشمس اليومي من أكثر العادات فعالية لدعم مظهر البشرة على المدى الطويل."
+          },
+          {
+            "sub_title": "ماذا تختار",
+            "description": "اختر منتجًا واسع الطيف بعامل حماية 30 فأكثر. وفّق القوام مع نوع بشرتك—سائل أو جيل للبشرة الدهنية، وكريمًا للبشرة الجافة."
+          },
+          {
+            "sub_title": "طريقة الاستخدام",
+            "description": "استخدم كمية تكفي لتغطية كل المناطق المعرضة بما فيها الأذن والرقبة واليدين. أعد الوضع كل ساعتين خارج المنزل وبعد السباحة أو التعرق أو التجفيف بالمنشفة."
+          },
+          {
+            "sub_title": null,
+            "description": "حتى في الأيام الغائمة تصل الأشعة إلى بشرتك—حافظ على العادة طوال العام."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gentle_cleanser",
+      "en": {
+        "title": "Choose a gentle cleanser",
+        "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed8d0b7?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Protect your barrier",
+            "description": "Harsh soaps can strip natural lipids and leave skin tight or reactive. A mild cleanser helps preserve the skin barrier that keeps moisture in and irritants out."
+          },
+          {
+            "sub_title": "Water temperature",
+            "description": "Use lukewarm water instead of hot water, which can worsen dryness and redness."
+          },
+          {
+            "sub_title": "Drying off",
+            "description": "Pat your face dry with a clean towel instead of rubbing, especially if your skin is sensitive."
+          },
+          {
+            "sub_title": null,
+            "description": "If makeup is heavy, consider a dedicated first step (e.g. cleansing oil or micellar water) before your regular cleanser."
+          }
+        ]
+      },
+      "ar": {
+        "title": "اختر غسولًا لطيفًا",
+        "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed8d0b7?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "احمِ حاجز البشرة",
+            "description": "الصابون القاسي قد يزيل الدهون الطبيعية ويترك البشرة مشدودة أو سريعة الاستجابة. الغسول المعتدل يساعد على الحفاظ على الحاجز الذي يحبس الترطيب ويقلل التهيج."
+          },
+          {
+            "sub_title": "حرارة الماء",
+            "description": "استخدم ماء فاترًا بدلًا من الساخن جدًا الذي قد يزيد الجفاف والاحمرار."
+          },
+          {
+            "sub_title": "التجفيف",
+            "description": "جفّف وجهك بالتربيت بمنشفة نظيفة بدل الفرك، خاصة إذا كانت بشرتك حساسة."
+          },
+          {
+            "sub_title": null,
+            "description": "إذا كان المكياج ثقيلًا فكر بخطوة أولى مخصصة (زيت تنظيف أو ماء ميسيلار) قبل غسولك المعتاد."
+          }
+        ]
+      }
+    },
+    {
+      "id": "moisturize",
+      "en": {
+        "title": "Moisturize after washing",
+        "image": "https://images.unsplash.com/photo-1620916566398-39b1148de7d4?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Best timing",
+            "description": "Apply moisturizer to slightly damp skin after cleansing to help lock in water."
+          },
+          {
+            "sub_title": "Seasonal tweaks",
+            "description": "In humid weather, lighter gels or lotions may feel better. In dry or cold air, richer creams or balms can reduce tightness."
+          },
+          {
+            "sub_title": "Sensitive skin",
+            "description": "Fragrance-free formulas are often easier to tolerate when skin is reactive."
+          },
+          {
+            "sub_title": null,
+            "description": "Do not skip moisturizer if your skin is oily—choose a non-comedogenic, oil-free texture instead."
+          }
+        ]
+      },
+      "ar": {
+        "title": "رطّب بعد الغسل",
+        "image": "https://images.unsplash.com/photo-1620916566398-39b1148de7d4?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "أفضل توقيت",
+            "description": "ضع المرطب على بشرة رطبة قليلًا بعد الغسل لمساعدة حبس الماء في البشرة."
+          },
+          {
+            "sub_title": "حسب الموسم",
+            "description": "في الجو الرطب قد تناسبك جيلات أو محاليل خفيفة. في الجو الجاف أو البارد قد تفيد كريمات أو مراهم أغنى لتقليل الشد."
+          },
+          {
+            "sub_title": "البشرة الحساسة",
+            "description": "التركيبات الخالية من العطور غالبًا أسهل تحملًا عندما تكون البشرة سريعة الاستجابة."
+          },
+          {
+            "sub_title": null,
+            "description": "لا تتخطى الترطيب إذا كانت بشرتك دهنية—اختر قوامًا خفيفًا غير مسد للمسام."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydration_water",
+      "en": {
+        "title": "Stay hydrated",
+        "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Inside and out",
+            "description": "Adequate fluid intake supports circulation and general wellness. Pair drinking water with topical moisturizers for comfortable skin."
+          },
+          {
+            "sub_title": "Practical habits",
+            "description": "Keep a bottle nearby, sip regularly, and increase fluids in heat or during exercise—unless your clinician advises otherwise."
+          },
+          {
+            "sub_title": null,
+            "description": "Very high caffeine or alcohol intake can contribute to dehydration for some people; balance with water-rich foods and plain water."
+          }
+        ]
+      },
+      "ar": {
+        "title": "حافظ على الترطيب",
+        "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "من الداخل والخارج",
+            "description": "شرب كمية كافية من السوائل يدعم الدورة الدموية والصحة العامة. اجمع ذلك مع مرطبات موضعية لراحة أفضل للبشرة."
+          },
+          {
+            "sub_title": "عادات عملية",
+            "description": "أبقِ زجاجة قريبة، واشرب على فترات، وزد السوائل في الحر أو أثناء التمرين—ما لم ينصك طبيبك بخلاف ذلك."
+          },
+          {
+            "sub_title": null,
+            "description": "الكثير من الكافيين أو الكحول قد يزيد الجفاف لدى البعض؛ وازن ذلك بماء الشرب وأطعمة غنية بالماء."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sleep_skin",
+      "en": {
+        "title": "Prioritize sleep",
+        "image": "https://images.unsplash.com/photo-1541781774459-bb2eb2f60562?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Recovery time",
+            "description": "Consistent, quality sleep supports your body’s repair rhythms. Skin is also less exposed to daytime UV and pollution while you rest."
+          },
+          {
+            "sub_title": "Sleep hygiene",
+            "description": "Keep a regular schedule, dim screens before bed, and keep your bedroom cool and dark when possible."
+          },
+          {
+            "sub_title": null,
+            "description": "Chronic sleep debt can show up as dullness or stress-related breakouts for some people—small routine changes can help."
+          }
+        ]
+      },
+      "ar": {
+        "title": "اولِ النوم",
+        "image": "https://images.unsplash.com/photo-1541781774459-bb2eb2f60562?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "وقت التعافي",
+            "description": "النوم المنتظم والجيد يدعم إيقاعات التعافي في الجسم. كما تقل تعرض البشرة لأشعة النهار والملوثات أثناء الراحة."
+          },
+          {
+            "sub_title": "نظافة النوم",
+            "description": "حافظ على موعد ثابت، خفف الإضاءة والشاشات قبل النوم، وحاول أن يكون الغرفة باردة ومظلمة."
+          },
+          {
+            "sub_title": null,
+            "description": "نقص النوم المزمن قد يظهر كبهتان أو تهيج يتأثر بالتوتر لدى البعض—تغييرات بسيطة في الروتين قد تساعد."
+          }
+        ]
+      }
+    },
+    {
+      "id": "patch_test",
+      "en": {
+        "title": "Patch-test new products",
+        "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Why test first",
+            "description": "New serums, creams, or treatments can irritate or trigger allergy. A small-area test reduces the risk of a full-face reaction."
+          },
+          {
+            "sub_title": "How to test",
+            "description": "Apply a pea-sized amount behind the ear or on the inner arm once or twice daily for several days."
+          },
+          {
+            "sub_title": "Stop if",
+            "description": "Discontinue if you notice redness, itching, burning, or swelling. Seek medical advice for severe reactions."
+          },
+          {
+            "sub_title": null,
+            "description": "Introduce one new product at a time so you can tell what caused a problem."
+          }
+        ]
+      },
+      "ar": {
+        "title": "اختبر المنتجات الجديدة",
+        "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "لماذا الاختبار",
+            "description": "السيرومات أو الكريمات الجديدة قد تسبب تهيجًا أو حساسية. الاختبار على مساحة صغيرة يقلل خطر رد فعل على الوجه كاملًا."
+          },
+          {
+            "sub_title": "طريقة الاختبار",
+            "description": "ضع كمية بحجم حبة البازلاء خلف الأذن أو على الجزء الداخلي من الذراع مرة أو مرتين يوميًا لعدة أيام."
+          },
+          {
+            "sub_title": "توقف إذا",
+            "description": "أوقف الاستخدام عند احمرار أو حكة أو حرقة أو انتفاخ. اطلب رعاية طبية للردود الشديدة."
+          },
+          {
+            "sub_title": null,
+            "description": "أدخل منتجًا جديدًا واحدًا في كل مرة لتعرف السبب عند حدوث مشكلة."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hands_face",
+      "en": {
+        "title": "Keep hands off your face",
+        "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Bacteria and oil transfer",
+            "description": "Hands touch phones, keyboards, and surfaces. Touching your face can move oil and microbes to pores."
+          },
+          {
+            "sub_title": "Skincare routine",
+            "description": "Wash hands before applying products. Use clean applicators or pads when possible."
+          },
+          {
+            "sub_title": null,
+            "description": "Notice if you rest your chin on your hand during work—small awareness breaks can reduce breakouts for some people."
+          }
+        ]
+      },
+      "ar": {
+        "title": "ابعد يديك عن الوجه",
+        "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "نقل البكتيريا والزيوت",
+            "description": "اليدان تلمسان الهاتف واللوحة والأسطح. لمس الوجه قد ينقل الزيوت والجراثيم إلى المسام."
+          },
+          {
+            "sub_title": "أثناء العناية",
+            "description": "اغسل يديك قبل وضع المنتجات. استخدم أدوات أو وسادات نظيفة عند الإمكان."
+          },
+          {
+            "sub_title": null,
+            "description": "لاحظ إذا كنت تسند ذقنك على يدك أثناء العمل—زيادة الوعي قد تقلل البثور لدى البعض."
+          }
+        ]
+      }
+    },
+    {
+      "id": "humidifier",
+      "en": {
+        "title": "Mind dry indoor air",
+        "image": "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Heating and AC",
+            "description": "Indoor heating and air conditioning can lower humidity and increase water loss from the skin surface."
+          },
+          {
+            "sub_title": "What helps",
+            "description": "A room humidifier in dry seasons, shorter lukewarm showers, and richer moisturizers can reduce tight, flaky skin."
+          },
+          {
+            "sub_title": null,
+            "description": "Clean humidifier reservoirs as directed to avoid mold or mineral buildup."
+          }
+        ]
+      },
+      "ar": {
+        "title": "انتبه لجفاف الهواء داخل المنزل",
+        "image": "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "التدفئة والتكييف",
+            "description": "قد يخفض التدفئة والتكيف رطوبة الغرفة ويزيد فقدان الماء من سطح البشرة."
+          },
+          {
+            "sub_title": "ما الذي يساعد",
+            "description": "مرطب هواء في المواسم الجافة، واستحمام أقصر بالماء الفاتر، ومرطبات أغنى قد تقلل الشد والتقشر."
+          },
+          {
+            "sub_title": null,
+            "description": "نظّف خزان مرطب الهواء حسب التعليمات لتجنب العفن أو ترسب المعادن."
+          }
+        ]
+      }
+    },
+    {
+      "id": "diet_antioxidants",
+      "en": {
+        "title": "Eat colorful, balanced meals",
+        "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Whole foods",
+            "description": "Vegetables, fruits, lean proteins, and healthy fats support overall health, which includes your skin’s appearance."
+          },
+          {
+            "sub_title": "Sugar and processing",
+            "description": "Very high glycemic loads or ultra-processed foods may worsen breakouts for some individuals—balance matters."
+          },
+          {
+            "sub_title": null,
+            "description": "Omega-rich fish, nuts, and colorful produce are simple anchors for a skin-friendly plate."
+          }
+        ]
+      },
+      "ar": {
+        "title": "تناول وجبات متوازنة ومتنوعة",
+        "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "أطعمة كاملة",
+            "description": "الخضار والفواكه والبروتينات الخفيفة والدهون الصحية تدعم الصحة العامة بما فيها مظهر البشرة."
+          },
+          {
+            "sub_title": "السكر والمعالجة",
+            "description": "الأحمال الجلايسيمية العالية جدًا أو الأطعمة فائقة المعالجة قد تزيد البثور لدى البعض—التوازن مهم."
+          },
+          {
+            "sub_title": null,
+            "description": "السمك الغني بأوميغا والمكسرات والخضار الملون نقاط بسيطة لطبق يدعم البشرة."
+          }
+        ]
+      }
+    },
+    {
+      "id": "stress_skin",
+      "en": {
+        "title": "Manage stress when possible",
+        "image": "https://images.unsplash.com/photo-1506126610-8134363b6fc1?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Mind–skin link",
+            "description": "Stress can disturb sleep and lead to habits (like picking or skipping routines) that affect how your skin looks and feels."
+          },
+          {
+            "sub_title": "Small resets",
+            "description": "Short walks, breathing exercises, stretching, or hobbies you enjoy can lower tension over time."
+          },
+          {
+            "sub_title": null,
+            "description": "If stress feels overwhelming, consider speaking with a qualified professional for support."
+          }
+        ]
+      },
+      "ar": {
+        "title": "أدر التوتر قدر الإمكان",
+        "image": "https://images.unsplash.com/photo-1506126610-8134363b6fc1?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "الربط بين التوتر والبشرة",
+            "description": "التوتر قد يضطر النوم ويؤدي لعادات مثل العبث بالبشرة أو إهمال الروتين وتؤثر على مظهر البشرة."
+          },
+          {
+            "sub_title": "استراحات بسيطة",
+            "description": "مشي قصير أو تمارين تنفس أو تمدد أو هواية تفضلها قد تخفف التوتر مع الوقت."
+          },
+          {
+            "sub_title": null,
+            "description": "إذا كان التوتر مُرهقًا فكر في التحدث مع مختص للدعم النفسي."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shave_care",
+      "en": {
+        "title": "Shave with care",
+        "image": "https://images.unsplash.com/photo-1621607512214-2bc40ed6aed7?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Preparation",
+            "description": "Soften hair with warm water and use shaving gel or cream to reduce friction."
+          },
+          {
+            "sub_title": "Technique",
+            "description": "Use a clean, sharp blade and shave in the direction hair grows when you can, using light pressure."
+          },
+          {
+            "sub_title": "Aftercare",
+            "description": "Rinse cool, pat dry, and apply a gentle, alcohol-free balm to soothe the skin."
+          },
+          {
+            "sub_title": null,
+            "description": "Replace blades regularly—dull blades increase irritation and nicks."
+          }
+        ]
+      },
+      "ar": {
+        "title": "الحلاقة برفق",
+        "image": "https://images.unsplash.com/photo-1621607512214-2bc40ed6aed7?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "التحضير",
+            "description": "ليّن الشعر بماء دافئ واستخدم جلًا أو كريم حلاقة لتقليل الاحتكاك."
+          },
+          {
+            "sub_title": "الطريقة",
+            "description": "استخدم شفرة نظيفة وحادة واحلق مع اتجاه نمو الشعر عند الإمكان وبضغط خفيف."
+          },
+          {
+            "sub_title": "بعد الحلاقة",
+            "description": "اشطف بماء بارد، جفّف بالتربيت، ثم ضع مرهمًا لطيفًا بلا كحول لتهدئة البشرة."
+          },
+          {
+            "sub_title": null,
+            "description": "بدّل الشفرات بانتظام—الشفرة الباهتة تزيد التهيج والجروح."
+          }
+        ]
+      }
+    },
+    {
+      "id": "see_dermatologist",
+      "en": {
+        "title": "Know when to see a clinician",
+        "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Red flags",
+            "description": "Seek care for rapidly changing moles, severe or widespread rashes, painful lesions, fever with rash, or signs of infection."
+          },
+          {
+            "sub_title": "Apps and tools",
+            "description": "Screening apps can raise awareness but do not replace examination, diagnosis, or treatment by a licensed professional."
+          },
+          {
+            "sub_title": null,
+            "description": "When in doubt, booking an appointment is the safest option for your health."
+          }
+        ]
+      },
+      "ar": {
+        "title": "اعرف متى تزور الطبيب",
+        "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "علامات تحذيرية",
+            "description": "اطلب رعاية عند تغير سريع في الوحمات، أو طفح شديد منتشر، أو آفات مؤلمة، أو حمى مع طفح، أو علامات عدوى."
+          },
+          {
+            "sub_title": "التطبيقات والأدوات",
+            "description": "تطبيقات الفحص قد تزيد الوعي لكنها لا تحل محل الفحص والتشخيص والعلاج من مختص مرخّص."
+          },
+          {
+            "sub_title": null,
+            "description": "عند الشك، حجز موعد مع مختص هو الخيار الأآمن لصحتك."
+          }
+        ]
+      }
+    },
+    {
+      "id": "exfoliation_gentle",
+      "en": {
+        "title": "Exfoliate gently, not daily",
+        "image": "https://images.unsplash.com/photo-1616394584738-fc6e06e2b2b4?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Why less is often more",
+            "description": "Over-exfoliating can weaken the barrier and cause redness or peeling. Match frequency to your skin type and season."
+          },
+          {
+            "sub_title": "Chemical vs physical",
+            "description": "Mild acids (as directed) may suit some skin types better than harsh scrubs with large, jagged particles."
+          },
+          {
+            "sub_title": null,
+            "description": "Always follow with sunscreen when using exfoliating products that increase sun sensitivity."
+          }
+        ]
+      },
+      "ar": {
+        "title": "قشّر بلطف وليس يوميًا",
+        "image": "https://images.unsplash.com/photo-1616394584738-fc6e06e2b2b4?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "لماذا القليل أفضل أحيانًا",
+            "description": "الإفراط في التقشير قد يضعف الحاجز ويسبب احمرارًا أو تقشرًا. وفّق التكرار مع نوع بشرتك والموسم."
+          },
+          {
+            "sub_title": "كيميائي مقابل ميكانيكي",
+            "description": "أحماض خفيفة حسب التوجيه قد تناسب بعض الأنواع أكثر من المقشرات الخشنة ذات الحبيبات الكبيرة."
+          },
+          {
+            "sub_title": null,
+            "description": "التزم بواقي الشمس عند استخدام منتجات تزيد حساسية البشرة للشمس."
+          }
+        ]
+      }
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+      {
+        "id": "vitamin_c_morning",
+        "en": {
+          "title": "Use vitamin C in the morning",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Antioxidant protection",
+              "description": "Vitamin C helps neutralize free radicals caused by sun exposure and pollution.\nIt supports brighter and more even-looking skin over time."
+            },
+            {
+              "sub_title": "Layering",
+              "description": "Apply vitamin C serum after cleansing and before moisturizer.\nAlways follow with sunscreen for best results."
+            },
+            {
+              "sub_title": "Consistency",
+              "description": "Regular use is key—results appear gradually over weeks, not instantly."
+            }
+          ]
+        },
+        "ar": {
+          "title": "استخدم فيتامين C صباحًا",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "حماية مضادة للأكسدة",
+              "description": "يساعد فيتامين C على مقاومة الأضرار الناتجة عن الشمس والتلوث.\nيساهم في توحيد لون البشرة مع الوقت."
+            },
+            {
+              "sub_title": "طريقة الاستخدام",
+              "description": "يُستخدم بعد تنظيف البشرة وقبل المرطب.\nيجب وضع واقي الشمس بعده."
+            },
+            {
+              "sub_title": "الاستمرارية",
+              "description": "النتائج تحتاج وقتًا—الاستخدام المنتظم مهم."
+            }
+          ]
+        }
+      },
+      {
+        "id": "niacinamide_benefits",
+        "en": {
+          "title": "Consider niacinamide for balance",
+          "image": "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Oil regulation",
+              "description": "Niacinamide helps regulate sebum production, making it useful for oily or combination skin."
+            },
+            {
+              "sub_title": "Skin barrier",
+              "description": "It strengthens the skin barrier and improves tolerance to environmental stress."
+            },
+            {
+              "sub_title": "Compatibility",
+              "description": "Works well with most skincare ingredients and is generally well tolerated."
+            }
+          ]
+        },
+        "ar": {
+          "title": "استخدم النياسيناميد للتوازن",
+          "image": "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "تنظيم الدهون",
+              "description": "يساعد النياسيناميد في تقليل إفراز الدهون، مناسب للبشرة الدهنية."
+            },
+            {
+              "sub_title": "تقوية الحاجز",
+              "description": "يعزز من قوة حاجز البشرة ويقلل التأثر بالعوامل الخارجية."
+            },
+            {
+              "sub_title": "سهولة الاستخدام",
+              "description": "يتوافق مع معظم المنتجات ونادرًا ما يسبب تهيجًا."
+            }
+          ]
+        }
+      },
+      {
+        "id": "avoid_sleep_makeup",
+        "en": {
+          "title": "Never sleep with makeup",
+          "image": "https://images.unsplash.com/photo-1512499617640-c2f999098c01?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Clogged pores",
+              "description": "Sleeping with makeup traps dirt and oil inside pores, leading to breakouts."
+            },
+            {
+              "sub_title": "Skin repair",
+              "description": "Your skin repairs itself at night, and clean skin supports this process better."
+            },
+            {
+              "sub_title": "Quick routine",
+              "description": "Even if tired, use micellar water or wipes as a minimum step."
+            }
+          ]
+        },
+        "ar": {
+          "title": "لا تنم بالمكياج",
+          "image": "https://images.unsplash.com/photo-1512499617640-c2f999098c01?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "انسداد المسام",
+              "description": "المكياج يمنع تنفس البشرة ويسبب ظهور الحبوب."
+            },
+            {
+              "sub_title": "تجدد البشرة",
+              "description": "تنظف البشرة يساعدها على التعافي أثناء النوم."
+            },
+            {
+              "sub_title": "حل سريع",
+              "description": "استخدم ماء ميسيلار على الأقل إذا كنت متعبًا."
+            }
+          ]
+        }
+      },
+      {
+        "id": "use_spf_lips",
+        "en": {
+          "title": "Protect lips with SPF",
+          "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Sensitive area",
+              "description": "Lips are more vulnerable to sunburn and damage due to lack of melanin."
+            },
+            {
+              "sub_title": "Daily use",
+              "description": "Apply SPF lip balm daily, especially outdoors."
+            },
+            {
+              "sub_title": "Reapplication",
+              "description": "Reapply frequently after eating or drinking."
+            }
+          ]
+        },
+        "ar": {
+          "title": "احمِ الشفاه بواقي الشمس",
+          "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "منطقة حساسة",
+              "description": "الشفاه أكثر عرضة للحروق بسبب نقص الميلانين."
+            },
+            {
+              "sub_title": "الاستخدام اليومي",
+              "description": "استخدم مرطب شفاه بعامل حماية يوميًا."
+            },
+            {
+              "sub_title": "إعادة التطبيق",
+              "description": "أعد وضعه بعد الأكل أو الشرب."
+            }
+          ]
+        }
+      },
+      {
+        "id": "avoid_fragrance_sensitive",
+        "en": {
+          "title": "Avoid fragrances if sensitive",
+          "image": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Common irritant",
+              "description": "Fragrances are a common cause of irritation and allergic reactions."
+            },
+            {
+              "sub_title": "Safer option",
+              "description": "Choose fragrance-free or hypoallergenic products."
+            },
+            {
+              "sub_title": "Reading labels",
+              "description": "Look for terms like 'fragrance-free' not just 'unscented'."
+            }
+          ]
+        },
+        "ar": {
+          "title": "تجنب العطور للبشرة الحساسة",
+          "image": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "مسبب شائع للتهيج",
+              "description": "العطور قد تسبب حساسية وتهيج للبشرة."
+            },
+            {
+              "sub_title": "الخيار الآمن",
+              "description": "اختر منتجات خالية من العطور."
+            },
+            {
+              "sub_title": "قراءة المكونات",
+              "description": "تأكد من عبارة خالي من العطور وليس فقط عديم الرائحة."
+            }
+          ]
+        }
+      },
+      {
+        "id": "drink_less_sugar",
+        "en": {
+          "title": "Limit sugary drinks",
+          "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Glycation effect",
+              "description": "High sugar intake may contribute to collagen breakdown and skin aging."
+            },
+            {
+              "sub_title": "Breakouts",
+              "description": "Sugary drinks can trigger acne in some individuals."
+            },
+            {
+              "sub_title": "Better choice",
+              "description": "Replace with water, herbal tea, or fresh juices."
+            }
+          ]
+        },
+        "ar": {
+          "title": "قلل من المشروبات السكرية",
+          "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "تأثير السكر",
+              "description": "السكر الزائد قد يسرع شيخوخة البشرة."
+            },
+            {
+              "sub_title": "حب الشباب",
+              "description": "قد يزيد السكر من ظهور الحبوب لدى البعض."
+            },
+            {
+              "sub_title": "بدائل صحية",
+              "description": "استبدلها بالماء أو العصائر الطبيعية."
+            }
+          ]
+        }
+      },
+      {
+        "id": "clean_glasses",
+        "en": {
+          "title": "Clean your glasses regularly",
+          "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Skin contact",
+              "description": "Glasses rest on your nose and cheeks, collecting oil and bacteria."
+            },
+            {
+              "sub_title": "Prevent acne",
+              "description": "Cleaning them helps reduce breakouts in those areas."
+            },
+            {
+              "sub_title": "Routine",
+              "description": "Wipe them daily using proper cleaning solution."
+            }
+          ]
+        },
+        "ar": {
+          "title": "نظّف نظارتك بانتظام",
+          "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "ملامسة البشرة",
+              "description": "تلامس النظارات الوجه وقد تنقل الزيوت والبكتيريا."
+            },
+            {
+              "sub_title": "منع الحبوب",
+              "description": "تنظيفها يقلل ظهور الحبوب حول الأنف."
+            },
+            {
+              "sub_title": "روتين بسيط",
+              "description": "امسحها يوميًا بمحلول مناسب."
+            }
+          ]
+        }
+      },
+    {
+      "id": "lip_care",
+      "en": {
+        "title": "Protect your lips",
+        "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Barrier and sun",
+            "description": "Lips lack oil glands and burn easily. Use balm with emollients; in strong sun, choose SPF lip products."
+          },
+          {
+            "sub_title": "Avoid picking",
+            "description": "Peeling or licking lips repeatedly can worsen irritation—reapply balm instead."
+          },
+          {
+            "sub_title": null,
+            "description": "In very cold wind, cover with a scarf to reduce windburn."
+          }
+        ]
+      },
+      "ar": {
+        "title": "اعتنِ بشفاهك",
+        "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "الحاجز والشمس",
+            "description": "الشفاه تفتقر لغدد دهنية وتتعرض للحرق بسهولة. استخدم مرهمًا مرطبًا؛ وفي الشمس القوية اختر واقيًا بعامل حماية للشفاه."
+          },
+          {
+            "sub_title": "تجنب العبث",
+            "description": "تقشير الشفاه أو لعقها باستمرار قد يزيد التهيج—أعد وضع المرطب بدلًا من ذلك."
+          },
+          {
+            "sub_title": null,
+            "description": "في البرد والرياح القوية غطِ الفم بوشاح لتقليل الجفاف."
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise_circulation",
+      "en": {
+        "title": "Move for healthy circulation",
+        "image": "https://images.unsplash.com/photo-1571019613454-1cb2e99d2d01?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Blood flow",
+            "description": "Regular movement supports cardiovascular health and can give skin a healthy, rested look for many people."
+          },
+          {
+            "sub_title": "After workouts",
+            "description": "Rinse sweat off soon after exercise and change out of damp clothing to reduce irritation or body acne."
+          },
+          {
+            "sub_title": null,
+            "description": "Outdoor activity? Combine with sunscreen and a hat during peak UV hours."
+          }
+        ]
+      },
+      "ar": {
+        "title": "تحرك من أجل دورة دموية صحية",
+        "image": "https://images.unsplash.com/photo-1571019613454-1cb2e99d2d01?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "تدفق الدم",
+            "description": "الحركة المنتظمة تدعم صحة القلب والأوعية وقد تنعكس على مظهر البشرة لدى كثيرين."
+          },
+          {
+            "sub_title": "بعد التمرين",
+            "description": "اشطف العرق بعد التمرين بوقت قصير وغيّر الملابس الرطبة لتقليل التهيج أو حب الشباب على الجسم."
+          },
+          {
+            "sub_title": null,
+            "description": "للأنشطة الخارجية اجمع الحركة مع واقي الشمس وقبعة في أوقات الذروة."
+          }
+        ]
+      }
+    },
+    {
+      "id": "screen_breaks",
+      "en": {
+        "title": "Give your eyes and face a break",
+        "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Distance and blinking",
+            "description": "Long screen time reduces blink rate, which can dry the eyes and surrounding skin. Follow the 20-20-20 rule: every 20 minutes, look 20 feet away for 20 seconds."
+          },
+          {
+            "sub_title": "Posture",
+            "description": "Adjust screen height so you are not constantly leaning on your hand against your cheek."
+          },
+          {
+            "sub_title": null,
+            "description": "Night modes may reduce eye strain for some users; combine with regular breaks."
+          }
+        ]
+      },
+      "ar": {
+        "title": "امنح عينيك ووجهك استراحة",
+        "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "المسافة والرمش",
+            "description": "الجلوس طويلًا أمام الشاشة يقلل الرمش فيجف العين والمنطقة حولها. جرّب قاعدة 20-20-20: كل 20 دقيقة انظر لمسافة 20 قدمًا لمدة 20 ثانية."
+          },
+          {
+            "sub_title": "الوضعية",
+            "description": "اضبط ارتفاع الشاشة لتقليل ميل الرأس على اليد والخد."
+          },
+          {
+            "sub_title": null,
+            "description": "وضع الليل قد يخفف إجهاد العين لدى البعض—مع استمرار أخذ فترات راحة."
+          }
+        ]
+      }
+    },
+    {
+      "id": "retinoids_night",
+      "en": {
+        "title": "Night actives: use as directed",
+        "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Retinoids and acids",
+            "description": "Prescription or cosmetic retinoids and acids can improve texture and tone for some people but may irritate if overused."
+          },
+          {
+            "sub_title": "Sun protection",
+            "description": "Many of these ingredients increase photosensitivity—daily SPF is essential."
+          },
+          {
+            "sub_title": null,
+            "description": "Pregnant or breastfeeding individuals should ask a clinician before certain actives."
+          }
+        ]
+      },
+      "ar": {
+        "title": "مفعّلات ليلية: التزم بالتعليمات",
+        "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "الريتينويدات والأحماض",
+            "description": "قد تحسن بعض الريتينويدات أو الأحماض الملمس واللون لكن الإفراط يسبب تهيجًا."
+          },
+          {
+            "sub_title": "الحماية من الشمس",
+            "description": "كثير من هذه المكوّنات يزيد حساسية الشمس—واقي يومي ضروري."
+          },
+          {
+            "sub_title": null,
+            "description": "للحوامل أو المرضعات استشر الطبيب قبل بعض المفعّلات."
+          }
+        ]
+      }
+    },
+    {
+      "id": "winter_skin",
+      "en": {
+        "title": "Adjust care in cold weather",
+        "image": "https://images.unsplash.com/photo-1487412720507-e7ad376c9376?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "Cold and wind",
+            "description": "Low temperatures and wind increase transepidermal water loss. Richer creams and protective clothing help."
+          },
+          {
+            "sub_title": "Hands",
+            "description": "Apply hand cream after washing and wear gloves outdoors to prevent cracking."
+          },
+          {
+            "sub_title": null,
+            "description": "Continue sunscreen—UV reflects off snow and can still reach exposed skin."
+          }
+        ]
+      },
+      "ar": {
+        "title": "كيّف العناية في البرد",
+        "image": "https://images.unsplash.com/photo-1487412720507-e7ad376c9376?w=800&q=80",
+        "image_source": "network",
+        "body": [
+          {
+            "sub_title": "البرد والرياح",
+            "description": "انخفاض الحرارة والرياح يزيد فقدان الماء من البشرة. الكريمات الأغنى والملابس الواقية تساعد."
+          },
+          {
+            "sub_title": "اليدان",
+            "description": "ضع كريم يدين بعد الغسل وارتدِ قفازات خارج المنزل لتقليل التشقق."
+          },
+          {
+            "sub_title": null,
+            "description": "واصل واقي الشمس—الأشعة تنعكس عن الثلج وتصل للبشرة المعرضة."
+          }
+        ]
+      }
+    },
+
+      {
+        "id": "double_cleansing",
+        "en": {
+          "title": "Try double cleansing at night",
+          "image": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "What it means",
+              "description": "Double cleansing involves using an oil-based cleanser first to remove sunscreen and makeup, followed by a gentle water-based cleanser."
+            },
+            {
+              "sub_title": "Who benefits",
+              "description": "It’s especially helpful for people who wear sunscreen daily or makeup, or live in polluted environments."
+            },
+            {
+              "sub_title": "How to do it",
+              "description": "Massage the oil cleanser onto dry skin, rinse, then follow with a gentle cleanser to clean the pores."
+            },
+            {
+              "sub_title": null,
+              "description": "Avoid overdoing it if your skin is very dry or sensitive—once daily at night is enough."
+            }
+          ]
+        },
+        "ar": {
+          "title": "جرّب التنظيف المزدوج ليلًا",
+          "image": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "ما هو",
+              "description": "التنظيف المزدوج يعني استخدام منظف زيتي أولًا لإزالة المكياج وواقي الشمس، ثم غسول مائي لطيف."
+            },
+            {
+              "sub_title": "لمن يفيد",
+              "description": "مفيد لمن يستخدم واقي الشمس يوميًا أو المكياج أو يعيش في بيئة ملوثة."
+            },
+            {
+              "sub_title": "طريقة التطبيق",
+              "description": "دلّك المنظف الزيتي على بشرة جافة، اشطفه، ثم استخدم غسولًا لطيفًا لتنظيف المسام."
+            },
+            {
+              "sub_title": null,
+              "description": "لا تفرط في استخدامه إذا كانت بشرتك جافة أو حساسة—مرة مساءً كافية."
+            }
+          ]
+        }
+      },
+      {
+        "id": "clean_makeup_brushes",
+        "en": {
+          "title": "Clean makeup tools regularly",
+          "image": "https://images.unsplash.com/photo-1512499617640-c2f999098c01?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Why it matters",
+              "description": "Brushes and sponges collect bacteria, oil, and dead skin, which can clog pores and cause breakouts."
+            },
+            {
+              "sub_title": "Cleaning frequency",
+              "description": "Wash brushes weekly and sponges every few days using gentle soap or cleanser."
+            },
+            {
+              "sub_title": "Drying",
+              "description": "Let tools air dry completely before reuse to avoid bacterial growth."
+            },
+            {
+              "sub_title": null,
+              "description": "Avoid sharing makeup tools with others to reduce infection risk."
+            }
+          ]
+        },
+        "ar": {
+          "title": "نظّف أدوات المكياج بانتظام",
+          "image": "https://images.unsplash.com/photo-1512499617640-c2f999098c01?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "لماذا مهم",
+              "description": "تتجمع البكتيريا والزيوت وخلايا الجلد على الفرش والإسفنج مما قد يسبب انسداد المسام."
+            },
+            {
+              "sub_title": "عدد المرات",
+              "description": "اغسل الفرش أسبوعيًا والإسفنج كل عدة أيام باستخدام منظف لطيف."
+            },
+            {
+              "sub_title": "التجفيف",
+              "description": "اترك الأدوات لتجف تمامًا قبل الاستخدام لتجنب نمو البكتيريا."
+            },
+            {
+              "sub_title": null,
+              "description": "تجنب مشاركة أدوات المكياج مع الآخرين."
+            }
+          ]
+        }
+      },
+      {
+        "id": "use_clean_towels",
+        "en": {
+          "title": "Use a clean towel for your face",
+          "image": "https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Avoid contamination",
+              "description": "Using the same towel for body and face can transfer bacteria and irritants."
+            },
+            {
+              "sub_title": "Best practice",
+              "description": "Use a dedicated, clean towel for your face and replace it frequently."
+            },
+            {
+              "sub_title": "Drying technique",
+              "description": "Pat your skin gently instead of rubbing harshly."
+            },
+            {
+              "sub_title": null,
+              "description": "Disposable tissues can be an alternative for very sensitive skin."
+            }
+          ]
+        },
+        "ar": {
+          "title": "استخدم منشفة نظيفة للوجه",
+          "image": "https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "تجنب التلوث",
+              "description": "استخدام نفس المنشفة للجسم والوجه قد ينقل البكتيريا."
+            },
+            {
+              "sub_title": "أفضل ممارسة",
+              "description": "استخدم منشفة مخصصة للوجه وغيّرها باستمرار."
+            },
+            {
+              "sub_title": "طريقة التجفيف",
+              "description": "جفف بلطف بالتربيت بدل الفرك."
+            },
+            {
+              "sub_title": null,
+              "description": "يمكن استخدام مناديل نظيفة للبشرة الحساسة."
+            }
+          ]
+        }
+      },
+      {
+        "id": "check_expiry_products",
+        "en": {
+          "title": "Check product expiration dates",
+          "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Why it matters",
+              "description": "Expired skincare products may lose effectiveness and harbor bacteria."
+            },
+            {
+              "sub_title": "Common signs",
+              "description": "Changes in smell, texture, or color may indicate the product is no longer safe."
+            },
+            {
+              "sub_title": "Storage",
+              "description": "Keep products in a cool, dry place away from sunlight."
+            },
+            {
+              "sub_title": null,
+              "description": "Always check the PAO (period after opening) symbol on packaging."
+            }
+          ]
+        },
+        "ar": {
+          "title": "تحقق من صلاحية المنتجات",
+          "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "لماذا مهم",
+              "description": "المنتجات منتهية الصلاحية قد تفقد فعاليتها وتحتوي على بكتيريا."
+            },
+            {
+              "sub_title": "علامات التلف",
+              "description": "تغير الرائحة أو اللون أو القوام يدل على فساد المنتج."
+            },
+            {
+              "sub_title": "التخزين",
+              "description": "احفظ المنتجات في مكان بارد وجاف بعيدًا عن الشمس."
+            },
+            {
+              "sub_title": null,
+              "description": "تحقق من رمز مدة الاستخدام بعد الفتح (PAO)."
+            }
+          ]
+        }
+      },
+
+      {
+        "id": "wear_sunglasses",
+        "en": {
+          "title": "Wear sunglasses outdoors",
+          "image": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Eye protection",
+              "description": "Sunglasses protect the delicate skin around your eyes from UV damage."
+            },
+            {
+              "sub_title": "Prevent wrinkles",
+              "description": "They also reduce squinting, which can lead to fine lines over time."
+            },
+            {
+              "sub_title": "Choosing lenses",
+              "description": "Look for UV-protective lenses for proper protection."
+            },
+            {
+              "sub_title": null,
+              "description": "Combine with sunscreen for full protection."
+            }
+          ]
+        },
+        "ar": {
+          "title": "ارتدِ نظارات شمسية",
+          "image": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "حماية العين",
+              "description": "تحمي النظارات الشمسية البشرة الحساسة حول العين من الأشعة فوق البنفسجية."
+            },
+            {
+              "sub_title": "تقليل التجاعيد",
+              "description": "تقلل من التحديق الذي يسبب الخطوط الدقيقة."
+            },
+            {
+              "sub_title": "اختيار العدسات",
+              "description": "اختر نظارات توفر حماية من الأشعة فوق البنفسجية."
+            },
+            {
+              "sub_title": null,
+              "description": "استخدمها مع واقي الشمس لحماية كاملة."
+            }
+          ]
+        }
+      },
+
+      {
+        "id": "avoid_tight_clothes",
+        "en": {
+          "title": "Avoid tight clothing on skin",
+          "image": "https://images.unsplash.com/photo-1520975922284-7bdbf6c6c6d3?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Skin irritation",
+              "description": "Tight clothing can trap sweat and bacteria, leading to irritation or body acne."
+            },
+            {
+              "sub_title": "Better choice",
+              "description": "Wear loose, breathable fabrics like cotton."
+            },
+            {
+              "sub_title": "After sweating",
+              "description": "Change clothes promptly after workouts."
+            },
+            {
+              "sub_title": null,
+              "description": "Pay attention to friction areas like underarms and thighs."
+            }
+          ]
+        },
+        "ar": {
+          "title": "تجنب الملابس الضيقة",
+          "image": "https://images.unsplash.com/photo-1520975922284-7bdbf6c6c6d3?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "تهيج البشرة",
+              "description": "الملابس الضيقة تحبس العرق والبكتيريا مما قد يسبب التهيج."
+            },
+            {
+              "sub_title": "اختيار أفضل",
+              "description": "ارتدِ ملابس فضفاضة وقابلة للتهوية مثل القطن."
+            },
+            {
+              "sub_title": "بعد التعرق",
+              "description": "غيّر ملابسك فورًا بعد التمرين."
+            },
+            {
+              "sub_title": null,
+              "description": "انتبه للمناطق المعرضة للاحتكاك."
+            }
+          ]
+        }
+      },
+
+      {
+        "id": "avoid_hot_showers",
+        "en": {
+          "title": "Limit hot showers",
+          "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "Skin dryness",
+              "description": "Hot water strips natural oils, leading to dryness and irritation."
+            },
+            {
+              "sub_title": "Better option",
+              "description": "Use lukewarm water and limit shower time."
+            },
+            {
+              "sub_title": "After shower",
+              "description": "Apply moisturizer immediately after drying."
+            },
+            {
+              "sub_title": null,
+              "description": "Short showers help maintain skin hydration."
+            }
+          ]
+        },
+        "ar": {
+          "title": "قلل من الاستحمام بالماء الساخن",
+          "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80",
+          "image_source": "network",
+          "body": [
+            {
+              "sub_title": "جفاف البشرة",
+              "description": "الماء الساخن يزيل الزيوت الطبيعية ويسبب الجفاف."
+            },
+            {
+              "sub_title": "الخيار الأفضل",
+              "description": "استخدم ماءً فاترًا وقلل مدة الاستحمام."
+            },
+            {
+              "sub_title": "بعد الاستحمام",
+              "description": "ضع مرطبًا مباشرة بعد التجفيف."
+            },
+            {
+              "sub_title": null,
+              "description": "الاستحمام القصير يحافظ على ترطيب البشرة."
+            }
+          ]
+        }
+      }
+
+
+  ]
+}

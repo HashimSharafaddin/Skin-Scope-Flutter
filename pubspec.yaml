@@ -1,0 +1,93 @@
+name: skin_scope
+description: "Mobile app for skin health"
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  auto_route: 8.0.3
+  equatable: ^2.0.0
+  get_it: #for injection
+  flutter_svg: 2.0.10+1
+  flutter_bloc: ^8.1.6
+  dio: ^5.0.0
+  easy_localization: any
+  flutter_expandable_fab: #^2.0.0
+  intl: any
+
+  shared_preferences:   #^2.0.6
+  image_picker:
+  image_cropper: ^9.1.0
+  another_flushbar:
+  animated_visibility:
+  url_launcher:
+  persistent_bottom_nav_bar_v2: ^6.0.0
+  stylish_bottom_bar: ^1.1.1
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+
+  flutter_lints: 3.0.2
+  auto_route_generator: 8.0.0
+  flutter_gen_runner: 5.4.0
+  build_runner:
+
+
+
+flutter_gen:
+  output: lib/config/theme/gen
+  line_length: 80
+
+  integrations:
+    flutter_svg: true
+
+  assets:
+    enabled: true
+    outputs:
+      style: dot-delimiter
+      class_name: ProjectAssets
+
+  fonts:
+    enabled: true
+    outputs:
+      class_name: ProjectFontFamily
+
+  colors:
+    enabled: false
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/translations/
+    - assets/img/
+    - assets/fonts/
+    - assets/data/
+
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/cairo/Cairo-Regular.ttf
+        - asset: assets/fonts/cairo/Cairo-Bold.ttf
+        - asset: assets/fonts/cairo/Cairo-ExtraBold.ttf
+        - asset: assets/fonts/cairo/Cairo-SemiBold.ttf
+        - asset: assets/fonts/cairo/Cairo-Light.ttf
+        - asset: assets/fonts/cairo/Cairo-ExtraLight.ttf
+        - asset: assets/fonts/cairo/Cairo-Medium.ttf
+          style: normal

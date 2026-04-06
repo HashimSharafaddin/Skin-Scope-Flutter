@@ -1,0 +1,114 @@
+{
+  "en": [
+    {
+      "title": "Introduction",
+      "description": "This policy describes how the Skin Scope mobile app handles information on your device and when you use our services.",
+      "items": []
+    },
+    {
+      "title": "Data you provide",
+      "description": "",
+      "items": [
+        {
+          "sub_title": "Account and profile",
+          "description": "Details you enter when creating or maintaining an account, such as email and profile information."
+        },
+        {
+          "sub_title": "Images and feedback",
+          "description": "Images you upload for analysis and optional feedback such as ratings."
+        }
+      ]
+    },
+    {
+      "title": "How we use data",
+      "description": "To authenticate your account, process images and return results, improve reliability and security, and communicate important service notices when needed.",
+      "items": []
+    },
+    {
+      "title": "Storage and security",
+      "description": "We apply reasonable safeguards suited to the nature of the service. No mobile or online service can be guaranteed 100% secure.",
+      "items": []
+    },
+    {
+      "title": "Sharing",
+      "description": "We do not sell your personal information. Data may be processed by infrastructure providers strictly as needed to operate the app.",
+      "items": []
+    },
+    {
+      "title": "Your choices",
+      "description": "You may request account or data-related actions as offered in the app or by contacting support, subject to applicable law.",
+      "items": []
+    },
+    {
+      "title": "Children",
+      "description": "The app is not directed at children under the age required by local regulations.",
+      "items": []
+    },
+    {
+      "title": "Changes to this policy",
+      "description": "We may update this policy; continued use after changes means you accept the revised policy where permitted by law.",
+      "items": []
+    },
+    {
+      "title": "Contact",
+      "description": "Use the support channel provided with the app for privacy-related questions.",
+      "items": []
+    }
+  ],
+  "ar": [
+    {
+      "title": "مقدمة",
+      "description": "توضح هذه السياسة كيفية تعامل تطبيق Skin Scope مع المعلومات على جهازك وعند استخدام الخدمات.",
+      "items": []
+    },
+    {
+      "title": "البيانات التي تقدمها",
+      "description": "",
+      "items": [
+        {
+          "sub_title": "الحساب والملف الشخصي",
+          "description": "البيانات التي تدخلها عند إنشاء الحساب أو صيانته، مثل البريد الإلكتروني ومعلومات الملف الشخصي."
+        },
+        {
+          "sub_title": "الصور والملاحظات",
+          "description": "الصور التي ترفعها للتحليل وملاحظات اختيارية مثل التقييمات."
+        }
+      ]
+    },
+    {
+      "title": "كيفية استخدام البيانات",
+      "description": "للتحقق من الحساب، ومعالجة الصور وإرجاع النتائج، وتحسين الاعتمادية والأمان، وإبلاغك بما يهم تشغيل الخدمة عند الحاجة.",
+      "items": []
+    },
+    {
+      "title": "التخزين والأمان",
+      "description": "نطبق تدابير معقولة مناسبة لطبيعة الخدمة. لا يمكن ضمان أمان مطلق لأي خدمة عبر الإنترنت أو الهاتف.",
+      "items": []
+    },
+    {
+      "title": "المشاركة",
+      "description": "لا نبيع معلوماتك الشخصية. قد تُعالج البيانات لدى مزودي بنية تحتية حسب الحاجة لتشغيل التطبيق.",
+      "items": []
+    },
+    {
+      "title": "خياراتك",
+      "description": "يمكنك طلب إجراءات متعلقة بالحساب أو البيانات كما يُتاح في التطبيق أو عبر الدعم، وفق القانون المعمول به.",
+      "items": []
+    },
+    {
+      "title": "الأطفال",
+      "description": "التطبيق غير موجّه للأطفال دون السن المنصوص عليها محليًا.",
+      "items": []
+    },
+    {
+      "title": "تغييرات السياسة",
+      "description": "قد نحدّث السياسة؛ استمرار الاستخدام بعد التحديث يعني موافقتك حيث يسمح القانون.",
+      "items": []
+    },
+    {
+      "title": "التواصل",
+      "description": "استخدم قناة الدعم المرفقة مع التطبيق لأسئلة الخصوصية.",
+      "items": []
+    }
+  ]
+}
