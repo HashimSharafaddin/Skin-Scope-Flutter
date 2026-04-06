@@ -77,7 +77,7 @@ class OnBoardingWidgetOne extends StatelessWidget {
                         Text(
                           Strings.onboardingBody1.tr(),
                           textAlign: TextAlign.center,
-                          style: TextStyle(fontSize: 16, color: Colors.black87, fontFamily: 'Tajawal'),
+                          style: cairoMedium.copyWith(fontSize: 16, color: Colors.black87),
                         ),
 
 
